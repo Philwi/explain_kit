@@ -118,8 +118,11 @@ button.explain-term::after,
   font-size: 1.5rem; line-height: 1; color: var(--explain-muted); cursor: pointer;
 }
 .explain-close:focus-visible, .explain-list__item:focus-visible, .explain-pop__more:focus-visible { outline: 2px solid var(--explain-accent); outline-offset: 2px; }
+/* The 44px close button reaches below the title: the ring stays inside it and the title's bottom margin
+   keeps the first text line clear. */
+.explain-close:focus-visible { outline-offset: -4px; }
 
-.explain-pop__title { margin: 0 2.5rem 0.35rem 0; font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
+.explain-pop__title { margin: 0 2.5rem 1rem 0; font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
 .explain-pop__short { margin: 0 0 0.6rem; font-weight: 500; }
 .explain-pop__long, .explain-pop__how p { margin: 0 0 0.6rem; color: var(--explain-muted); }
 .explain-pop__label { margin: 0.6rem 0 0.2rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--explain-muted); }
